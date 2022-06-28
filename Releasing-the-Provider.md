@@ -52,6 +52,8 @@ _TODO: Document this step for `1.0.0`+ releases._
 
 You have successfully released the provider – notify interested parties.
 
+Users can use pre-releases by following steps outlined in [Using Early Releases of the Provider](https://github.com/juju/terraform-provider-juju/wiki/Using-Early-Releases-of-the-Provider).
+
 [0]: https://semver.org
 [1]: https://www.terraform.io/plugin/sdkv2/best-practices/versioning#versioning-specification
 [2]: https://www.terraform.io/plugin/sdkv2/best-practices/versioning#changelog-specification

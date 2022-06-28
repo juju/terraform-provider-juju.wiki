@@ -1,0 +1,57 @@
+When you want to create a new release of the provider follow these steps.
+
+## Decide the version number
+
+[Semantic versioning][0] is used to version releases of the provider. 
+
+See HashiCorp's [Version Specification][1] guide for more detailed information.
+
+### Pre-release versioning 
+
+Our pre-`1.0.0` releases are increments of `MINOR` and `PATCH` components, e.g. `0.1.0`, `0.1.1`, `0.2.0`, `0.3.0` etc..
+
+- `MAJOR` is always set to `0`
+- `MINOR` increments are used to signify addition of new features, breaking changes etc... (It effectively acts as the `MAJOR` component)
+- `PATCH` increments for fixing of bugs.
+
+## Update the `CHANGELOG`
+
+See HashiCorp's guide on the [Changelog Specification][2] on how to do this.
+
+Raise and merge a PR updating the `CHANGELOG.md` file.
+
+## Create a GitHub release
+
+Create a git tag in the form of `v*` matching the version you are releasing, e.g.:
+
+```sh
+git tag v0.1.0
+```
+
+Push the tag to trigger the Release workflow:
+
+```
+git push origin v0.1.0
+```
+
+This workflow executes `goreleaser` to build the provider for specified platforms and creates a GitHub release with build artefacts.
+
+## Update GitHub release notes
+
+Take the new contents of the `CHANGELOG.md` added in the earlier PR and use it to form the description of the GitHub release.
+
+If the release is a pre-release, ensure you select the "This is a pre-release" so it is appropriately labelled in the UI.
+
+## Terraform Registry
+
+> **Note** This can be skipped for pre-releases.
+
+_TODO: Document this step for `1.0.0`+ releases._
+
+## Done!
+
+You have successfully released the provider – notify interested parties.
+
+[0]: https://semver.org
+[1]: https://www.terraform.io/plugin/sdkv2/best-practices/versioning#versioning-specification
+[2]: https://www.terraform.io/plugin/sdkv2/best-practices/versioning#changelog-specification

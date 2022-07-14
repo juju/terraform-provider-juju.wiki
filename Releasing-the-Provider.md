@@ -44,15 +44,15 @@ If the release is a pre-release, ensure you select the "This is a pre-release" s
 
 ## Terraform Registry
 
-> **Note** This can be skipped for pre-releases.
+> **Note** Publish will operate once Terraform Registry integration is setup
 
-_TODO: Document this step for `1.0.0`+ releases._
+The release will automatically be made available via the Terraform Registry. 
 
 ## Done!
 
 You have successfully released the provider – notify interested parties.
 
-Users can use pre-releases by following steps outlined in [Using Early Releases of the Provider](https://github.com/juju/terraform-provider-juju/wiki/Using-Early-Releases-of-the-Provider).
+Users can use pre-releases from GitHub or artefacts built locally by following steps outlined in [Using Early Releases of the Provider](https://github.com/juju/terraform-provider-juju/wiki/Using-Early-Releases-of-the-Provider).
 
 [0]: https://semver.org
 [1]: https://www.terraform.io/plugin/sdkv2/best-practices/versioning#versioning-specification

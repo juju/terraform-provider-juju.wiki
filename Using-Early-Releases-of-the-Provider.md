@@ -16,10 +16,10 @@ cat << EOF > ~/.terraformrc
 provider_installation {
   filesystem_mirror {
     path    = "/usr/share/terraform/providers/juju"
-    include = ["registry.terraform.io/juju/juju"]
+    include = ["registry.terraform.io/canonical/juju"]
   }
   direct {
-    exclude = ["registry.terraform.io/juju/juju"]
+    exclude = ["registry.terraform.io/canonical/juju"]
   }
 }
 EOF
@@ -31,7 +31,7 @@ EOF
 terraform {
   required_providers {
     juju = {
-      source  = "juju/juju"
+      source  = "canonical/juju"
       version = "0.0.1"
     }
   }

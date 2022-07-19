@@ -34,13 +34,17 @@ Push the tag to trigger the Release workflow:
 git push origin v0.1.0
 ```
 
-This workflow executes `goreleaser` to build the provider for specified platforms and creates a GitHub release with build artefacts.
+This workflow executes `goreleaser` to build the provider for specified platforms and creates a GitHub *draft* release with build artefacts.
 
 ## Update GitHub release notes
 
 Take the new contents of the `CHANGELOG.md` added in the earlier PR and use it to form the description of the GitHub release.
 
+## Publish the GitHub Release
+
 If the release is a pre-release, ensure you select the "This is a pre-release" so it is appropriately labelled in the UI.
+
+Once happy, click `Publish release`. 
 
 ## Terraform Registry
 

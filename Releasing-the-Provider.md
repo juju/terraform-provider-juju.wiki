@@ -52,9 +52,14 @@ Once happy, click `Publish release`.
 
 The release will automatically be made available via the Terraform Registry. 
 
+## Notifications
+
+1. [CharmHub Discourse](https://discourse.charmhub.io/tags/c/announcements-and-community/33/terraform) using the "announcements" category and "terraform" and "juju" tags.
+2. [Terraform Provider for Juju room in the Juju Matrix](https://matrix.to/#/#terraform-provider-juju:ubuntu.com).
+
 ## Done!
 
-You have successfully released the provider – notify interested parties.
+You have successfully released the provider
 
 Users can use pre-releases from GitHub or artefacts built locally by following steps outlined in [Using Early Releases of the Provider](https://github.com/juju/terraform-provider-juju/wiki/Using-Early-Releases-of-the-Provider).
 

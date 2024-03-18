@@ -14,6 +14,12 @@ Our pre-`1.0.0` releases are increments of `MINOR` and `PATCH` components, e.g. 
 - `MINOR` increments are used to signify addition of new features, breaking changes etc... (It effectively acts as the `MAJOR` component)
 - `PATCH` increments for fixing of bugs.
 
+## Curate the Milestone items
+
+We make releases based on our [milestones](https://github.com/juju/terraform-provider-juju/milestones), and the items in the milestone corresponding to the version being released need to be checked prior to the release.
+
+All the issues and pull-requests in the milestone should be either closed or moved to the next milestone before starting the release process.
+
 ## Update the `CHANGELOG`
 
 See HashiCorp's guide on the [Changelog Specification][2] on how to do this.

@@ -30,6 +30,8 @@ We are in the process of creating unit tests for the `internal/juju` code. All n
 
 These test use the `github.com/stretchr/testify/suite` and are mocked using the `go.uber.org/mock` package. Please see https://github.com/juju/terraform-provider-juju/pull/433 for examples. 
 
+The `go generate` lines should be added to the package_test.go file.
+
 ## Writing Acceptance Tests
 
 Acceptance tests usually require Terraform plans to be included to the various steps of the test.

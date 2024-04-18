@@ -1,5 +1,9 @@
 When you want to create a new release of the provider follow these steps.
 
+## Create a Release Candidate
+
+Create a tag for the tip of main which begins with `rc` then the expected release number. As we do not have branches, hold any PRs until we know if the release candidate can be shipped as is.
+
 ## Decide the version number
 
 [Semantic versioning][0] is used to version releases of the provider. 

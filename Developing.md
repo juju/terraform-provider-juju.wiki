@@ -42,6 +42,7 @@ The example can be found in the comments to `GetStringFromTemplateWithData` func
 
 Prior to running the tests locally, ensure you have the following environmental variables set:
 
+- `JUJU_AGENT_VERSION `
 - `JUJU_CONTROLLER_ADDRESSES`
 - `JUJU_USERNAME`
 - `JUJU_PASSWORD`

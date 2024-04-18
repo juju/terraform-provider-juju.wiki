@@ -1,7 +1,5 @@
 ## Developing the Provider
 
-__Note:__ Commits provided as part of a PR must be [signed via git](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits) for the PR to merge.
-
 ## Planning & Design
 
 When creating a new resource, datasource or changing a current schema please document the
@@ -17,9 +15,9 @@ If you wish to work on the provider, you'll first need [Go](http://www.golang.or
 
 See also [Building The Provider](https://github.com/juju/terraform-provider-juju?tab=readme-ov-file#building-the-provider) 
 
-## Style
-1. Use 
-2. All commit messages must be meaningful and include why the change is being made. 
+__Note:__ Commits provided as part of a PR must be [signed via git](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits) for the PR to merge.
+
+__Note:__ All commit messages must be meaningful and include why the change is being made.
 
 ## Docs
 The docs/resources/\*.md and docs/data-sources/\*.md files are generated with `make docs` from the 
@@ -100,6 +98,10 @@ go mod tidy
 ```
 
 Then commit the changes to `go.mod` and `go.sum`.
+
+## Debugging
+
+See the [Debugging](https://github.com/juju/terraform-provider-juju?tab=readme-ov-file#debugging) section of the README.md
 
 ## Troubleshooting failures while developing
 

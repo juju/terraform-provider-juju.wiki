@@ -34,7 +34,7 @@ Note: Using a `v` at the beginning of the tag will trigger the release GitHub Ac
 
 [Announcements](#annoucements) 
 
-Users can use release candidates from GitHub or artefacts built locally by following steps outlined in [Using Early Releases of the Provider](https://github.com/juju/terraform-provider-juju/wiki/Using-Early-Releases-of-the-Provider).
+Users can use release candidates from GitHub or artefacts built locally by following steps outlined in [Using Release Candidates of the Provider](https://github.com/juju/terraform-provider-juju/wiki/Using-Release-Candidates-of-the-Provider).
 
 # Create a GitHub release
 

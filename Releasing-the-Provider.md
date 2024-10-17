@@ -48,7 +48,7 @@ Once happy, go back to the release page click `Publish release`.
 
 ## Close the milestone for this release
 
-https://github.com/juju/terraform-provider-juju/milestone/ 
+https://github.com/juju/terraform-provider-juju/milestones/ 
 
 ## Terraform Registry
 

@@ -46,6 +46,10 @@ This workflow executes `goreleaser` to build the provider for specified platform
 
 Once happy, go back to the release page click `Publish release`. 
 
+## Close the milestone for this release
+
+https://github.com/juju/terraform-provider-juju/milestone/ 
+
 ## Terraform Registry
 
 > **Note** Publish will operate once Terraform Registry integration is setup

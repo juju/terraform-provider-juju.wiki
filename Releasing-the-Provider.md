@@ -16,11 +16,13 @@ All the issues and pull-requests in the milestone should be either closed or mov
 
 # Create a Release Candidate
 
-## Update the `CHANGELOG`
+## Update the `CHANGELOG` and makefile version
 
 See HashiCorp's guide on the [Changelog Specification][2] on how to do this.
 
 Raise and merge a PR updating the `CHANGELOG.md` file.
+
+Update the variable `EDGE_VERSION` in the makefile to the new version.
 
 ## Create a tag for the release candidate
 
